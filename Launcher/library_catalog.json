@@ -1,0 +1,762 @@
+[
+  {
+    "id": "gta5",
+    "name": "Grand Theft Auto V",
+    "cover": "assets/covers/grand-theft-auto-v.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 271590
+  },
+  {
+    "id": "red_dead_redemption_2",
+    "name": "Red Dead Redemption 2",
+    "cover": "assets/covers/red-dead-redemption-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1174180
+  },
+  {
+    "id": "tekken_8",
+    "name": "TEKKEN 8",
+    "cover": "assets/covers/tekken-8.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1778820
+  },
+  {
+    "id": "god_of_war_ragnarok",
+    "name": "God of War Ragnarök",
+    "cover": "assets/covers/god-of-war-ragnarok.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2322010
+  },
+  {
+    "id": "forza_horizon_5",
+    "name": "Forza Horizon 5",
+    "cover": "assets/covers/forza-horizon-5.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1551360
+  },
+  {
+    "id": "elden_ring",
+    "name": "ELDEN RING",
+    "cover": "assets/covers/elden-ring.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1245620
+  },
+  {
+    "id": "resident_evil_4",
+    "name": "Resident Evil 4",
+    "cover": "assets/covers/resident-evil-4.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2050650
+  },
+  {
+    "id": "street_fighter_6",
+    "name": "Street Fighter 6",
+    "cover": "assets/covers/street-fighter-6.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1364780
+  },
+  {
+    "id": "call_of_duty",
+    "name": "Call of Duty: Black Ops 6",
+    "cover": "assets/covers/call-of-duty-black-ops-6.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1938090
+  },
+  {
+    "id": "cyberpunk_2077",
+    "name": "Cyberpunk 2077",
+    "cover": "assets/covers/cyberpunk-2077.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1091500
+  },
+  {
+    "id": "baldurs_gate_3",
+    "name": "Baldur's Gate 3",
+    "cover": "assets/covers/baldurs-gate-3.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1086940
+  },
+  {
+    "id": "hogwarts_legacy",
+    "name": "Hogwarts Legacy",
+    "cover": "assets/covers/hogwarts-legacy.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 990080
+  },
+  {
+    "id": "spider_man_remastered",
+    "name": "Marvel's Spider-Man Remastered",
+    "cover": "assets/covers/marvels-spider-man-remastered.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1817070
+  },
+  {
+    "id": "the_last_of_us_part_1",
+    "name": "The Last of Us Part I",
+    "cover": "assets/covers/the-last-of-us-part-1.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1888930
+  },
+  {
+    "id": "horizon_forbidden_west",
+    "name": "Horizon Forbidden West Complete Edition",
+    "cover": "assets/covers/horizon-forbidden-west.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2420110
+  },
+  {
+    "id": "ghost_of_tsushima",
+    "name": "Ghost of Tsushima DIRECTOR'S CUT",
+    "cover": "assets/covers/ghost-of-tsushima.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2215430
+  },
+  {
+    "id": "god_of_war",
+    "name": "God of War",
+    "cover": "assets/covers/god-of-war.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1593500
+  },
+  {
+    "id": "sekiro",
+    "name": "Sekiro: Shadows Die Twice",
+    "cover": "assets/covers/sekiro-shadows-die-twice.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 814380
+  },
+  {
+    "id": "dark_souls_3",
+    "name": "DARK SOULS III",
+    "cover": "assets/covers/dark-souls-3.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 374320
+  },
+  {
+    "id": "black_myth_wukong",
+    "name": "Black Myth: Wukong",
+    "cover": "assets/covers/black-myth-wukong.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2358720
+  },
+  {
+    "id": "lies_of_p",
+    "name": "Lies of P",
+    "cover": "assets/covers/lies-of-p.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1627720
+  },
+  {
+    "id": "monster_hunter_wilds",
+    "name": "Monster Hunter Wilds",
+    "cover": "assets/covers/monster-hunter-wilds.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2246340
+  },
+  {
+    "id": "monster_hunter_world",
+    "name": "Monster Hunter: World",
+    "cover": "assets/covers/monster-hunter-world.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 582010
+  },
+  {
+    "id": "monster_hunter_rise",
+    "name": "MONSTER HUNTER RISE",
+    "cover": "assets/covers/monster-hunter-rise.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1446780
+  },
+  {
+    "id": "devil_may_cry_5",
+    "name": "Devil May Cry 5",
+    "cover": "assets/covers/devil-may-cry-5.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 601150
+  },
+  {
+    "id": "dragon_ball_fighterz",
+    "name": "DRAGON BALL FighterZ",
+    "cover": "assets/covers/dragon-ball-fighterz.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 678950
+  },
+  {
+    "id": "dragon_ball_z_kakarot",
+    "name": "DRAGON BALL Z: KAKAROT",
+    "cover": "assets/covers/dragon-ball-z-kakarot.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 851850
+  },
+  {
+    "id": "naruto_connections",
+    "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+    "cover": "assets/covers/naruto-storm-connections.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1020790
+  },
+  {
+    "id": "one_piece_pirate_warriors_4",
+    "name": "ONE PIECE: PIRATE WARRIORS 4",
+    "cover": "assets/covers/one-piece-pirate-warriors-4.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1089090
+  },
+  {
+    "id": "jujutsu_kaisen_cursed_clash",
+    "name": "Jujutsu Kaisen Cursed Clash",
+    "cover": "assets/covers/jujutsu-kaisen-cursed-clash.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1877020
+  },
+  {
+    "id": "demon_slayer",
+    "name": "Demon Slayer: The Hinokami Chronicles",
+    "cover": "assets/covers/demon-slayer-hinokami-chronicles.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1490890
+  },
+  {
+    "id": "my_hero_ones_justice_2",
+    "name": "MY HERO ONE'S JUSTICE 2",
+    "cover": "assets/covers/my-hero-ones-justice-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1058450
+  },
+  {
+    "id": "mortal_kombat_11",
+    "name": "Mortal Kombat 11",
+    "cover": "assets/covers/mortal-kombat-11.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 976310
+  },
+  {
+    "id": "final_fantasy_7_rebirth",
+    "name": "FINAL FANTASY VII REBIRTH",
+    "cover": "assets/covers/final-fantasy-7-rebirth.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2909400
+  },
+  {
+    "id": "injustice_2",
+    "name": "Injustice 2",
+    "cover": "assets/covers/injustice-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 627270
+  },
+  {
+    "id": "guilty_gear_strive",
+    "name": "GUILTY GEAR -STRIVE-",
+    "cover": "assets/covers/guilty-gear-strive.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1384160
+  },
+  {
+    "id": "king_of_fighters_15",
+    "name": "THE KING OF FIGHTERS XV",
+    "cover": "assets/covers/king-of-fighters-15.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1498570
+  },
+  {
+    "id": "wwe_2k24",
+    "name": "WWE 2K24",
+    "cover": "assets/covers/wwe-2k24.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2315690
+  },
+  {
+    "id": "nba_2k25",
+    "name": "NBA 2K25",
+    "cover": "assets/covers/nba-2k25.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2878980
+  },
+  {
+    "id": "ea_sports_fc_25",
+    "name": "EA SPORTS FC 25",
+    "cover": "assets/covers/ea-sports-fc-25.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2669320
+  },
+  {
+    "id": "efootball",
+    "name": "eFootball",
+    "cover": "assets/covers/efootball.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1665460
+  },
+  {
+    "id": "football_manager_2024",
+    "name": "Football Manager 2024",
+    "cover": "assets/covers/football-manager-2024.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2252570
+  },
+  {
+    "id": "f1_24",
+    "name": "F1 24",
+    "cover": "assets/covers/f1-24.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2488620
+  },
+  {
+    "id": "forza_horizon_4",
+    "name": "Forza Horizon 4",
+    "cover": "assets/covers/forza-horizon-4.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1293830
+  },
+  {
+    "id": "need_for_speed_heat",
+    "name": "Need for Speed Heat",
+    "cover": "assets/covers/need-for-speed-heat.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1222680
+  },
+  {
+    "id": "need_for_speed_unbound",
+    "name": "Need for Speed Unbound",
+    "cover": "assets/covers/need-for-speed-unbound.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1846380
+  },
+  {
+    "id": "the_crew_motorfest",
+    "name": "The Crew Motorfest",
+    "cover": "assets/covers/the-crew-motorfest.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2698940
+  },
+  {
+    "id": "assetto_corsa_competizione",
+    "name": "Assetto Corsa Competizione",
+    "cover": "assets/covers/assetto-corsa-competizione.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 805550
+  },
+  {
+    "id": "beamng_drive",
+    "name": "BeamNG.drive",
+    "cover": "assets/covers/beamng-drive.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 284160
+  },
+  {
+    "id": "euro_truck_simulator_2",
+    "name": "Euro Truck Simulator 2",
+    "cover": "assets/covers/euro-truck-simulator-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 227300
+  },
+  {
+    "id": "american_truck_simulator",
+    "name": "American Truck Simulator",
+    "cover": "assets/covers/american-truck-simulator.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 270880
+  },
+  {
+    "id": "rocket_league",
+    "name": "Rocket League",
+    "cover": "assets/covers/rocket-league.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 252950
+  },
+  {
+    "id": "helldivers_2",
+    "name": "HELLDIVERS 2",
+    "cover": "assets/covers/helldivers-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 553850
+  },
+  {
+    "id": "space_marine_2",
+    "name": "Warhammer 40,000: Space Marine 2",
+    "cover": "assets/covers/space-marine-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2183900
+  },
+  {
+    "id": "remnant_2",
+    "name": "Remnant II",
+    "cover": "assets/covers/remnant-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1282100
+  },
+  {
+    "id": "destiny_2",
+    "name": "Destiny 2",
+    "cover": "assets/covers/destiny-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1085660
+  },
+  {
+    "id": "halo_infinite",
+    "name": "Halo Infinite",
+    "cover": "assets/covers/halo-infinite.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1240440
+  },
+  {
+    "id": "doom_eternal",
+    "name": "DOOM Eternal",
+    "cover": "assets/covers/doom-eternal.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 782330
+  },
+  {
+    "id": "doom_2016",
+    "name": "DOOM",
+    "cover": "assets/covers/doom-2016.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 379720
+  },
+  {
+    "id": "wolfenstein_2",
+    "name": "Wolfenstein II: The New Colossus",
+    "cover": "assets/covers/wolfenstein-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 612880
+  },
+  {
+    "id": "metro_exodus",
+    "name": "Metro Exodus",
+    "cover": "assets/covers/metro-exodus.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 412020
+  },
+  {
+    "id": "borderlands_3",
+    "name": "Borderlands 3",
+    "cover": "assets/covers/borderlands-3.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 397540
+  },
+  {
+    "id": "tiny_tinas_wonderlands",
+    "name": "Tiny Tina's Wonderlands",
+    "cover": "assets/covers/tiny-tinas-wonderlands.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1286680
+  },
+  {
+    "id": "far_cry_6",
+    "name": "Far Cry 6",
+    "cover": "assets/covers/far-cry-6.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2369390
+  },
+  {
+    "id": "far_cry_5",
+    "name": "Far Cry 5",
+    "cover": "assets/covers/far-cry-5.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 552520
+  },
+  {
+    "id": "assassins_creed_valhalla",
+    "name": "Assassin's Creed Valhalla",
+    "cover": "assets/covers/assassins-creed-valhalla.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2208920
+  },
+  {
+    "id": "assassins_creed_odyssey",
+    "name": "Assassin's Creed Odyssey",
+    "cover": "assets/covers/assassins-creed-odyssey.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 812140
+  },
+  {
+    "id": "assassins_creed_origins",
+    "name": "Assassin's Creed Origins",
+    "cover": "assets/covers/assassins-creed-origins.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 582160
+  },
+  {
+    "id": "watch_dogs_2",
+    "name": "Watch Dogs 2",
+    "cover": "assets/covers/watch-dogs-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 447040
+  },
+  {
+    "id": "rainbow_six_siege",
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "cover": "assets/covers/rainbow-six-siege.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 359550
+  },
+  {
+    "id": "the_division_2",
+    "name": "Tom Clancy's The Division 2",
+    "cover": "assets/covers/the-division-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2221490
+  },
+  {
+    "id": "counter_strike_2",
+    "name": "Counter-Strike 2",
+    "cover": "assets/covers/counter-strike-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 730
+  },
+  {
+    "id": "pubg",
+    "name": "PUBG: BATTLEGROUNDS",
+    "cover": "assets/covers/pubg-battlegrounds.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 578080
+  },
+  {
+    "id": "apex_legends",
+    "name": "Apex Legends",
+    "cover": "assets/covers/apex-legends.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1172470
+  },
+  {
+    "id": "overwatch_2",
+    "name": "Overwatch 2",
+    "cover": "assets/covers/overwatch-2.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2357570
+  },
+  {
+    "id": "marvel_rivals",
+    "name": "Marvel Rivals",
+    "cover": "assets/covers/marvel-rivals.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2767030
+  },
+  {
+    "id": "dead_by_daylight",
+    "name": "Dead by Daylight",
+    "cover": "assets/covers/dead-by-daylight.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 381210
+  },
+  {
+    "id": "phasmophobia",
+    "name": "Phasmophobia",
+    "cover": "assets/covers/phasmophobia.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 739630
+  },
+  {
+    "id": "lethal_company",
+    "name": "Lethal Company",
+    "cover": "assets/covers/lethal-company.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1966720
+  },
+  {
+    "id": "ready_or_not",
+    "name": "Ready or Not",
+    "cover": "assets/covers/ready-or-not.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1144200
+  },
+  {
+    "id": "palworld",
+    "name": "Palworld",
+    "cover": "assets/covers/palworld.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1623730
+  },
+  {
+    "id": "ark_survival_ascended",
+    "name": "ARK: Survival Ascended",
+    "cover": "assets/covers/ark-survival-ascended.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 2399830
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "cover": "assets/covers/rust.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 252490
+  },
+  {
+    "id": "sons_of_the_forest",
+    "name": "Sons Of The Forest",
+    "cover": "assets/covers/sons-of-the-forest.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1326470
+  },
+  {
+    "id": "valheim",
+    "name": "Valheim",
+    "cover": "assets/covers/valheim.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 892970
+  },
+  {
+    "id": "terraria",
+    "name": "Terraria",
+    "cover": "assets/covers/terraria.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 105600
+  },
+  {
+    "id": "stardew_valley",
+    "name": "Stardew Valley",
+    "cover": "assets/covers/stardew-valley.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 413150
+  },
+  {
+    "id": "no_mans_sky",
+    "name": "No Man's Sky",
+    "cover": "assets/covers/no-mans-sky.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 275850
+  },
+  {
+    "id": "subnautica",
+    "name": "Subnautica",
+    "cover": "assets/covers/subnautica.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 264710
+  },
+  {
+    "id": "the_witcher_3",
+    "name": "The Witcher 3: Wild Hunt",
+    "cover": "assets/covers/the-witcher-3.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 292030
+  },
+  {
+    "id": "skyrim_special_edition",
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "cover": "assets/covers/skyrim-special-edition.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 489830
+  },
+  {
+    "id": "fallout_4",
+    "name": "Fallout 4",
+    "cover": "assets/covers/fallout-4.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 377160
+  },
+  {
+    "id": "starfield",
+    "name": "Starfield",
+    "cover": "assets/covers/starfield.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1716740
+  },
+  {
+    "id": "death_stranding_directors_cut",
+    "name": "DEATH STRANDING DIRECTOR'S CUT",
+    "cover": "assets/covers/death-stranding-directors-cut.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 1850570
+  },
+  {
+    "id": "control_ultimate_edition",
+    "name": "Control Ultimate Edition",
+    "cover": "assets/covers/control-ultimate-edition.png",
+    "platform": "PC",
+    "locked": true,
+    "steam_app_id": 870780
+  }
+]

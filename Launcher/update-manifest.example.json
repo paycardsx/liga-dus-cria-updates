@@ -1,0 +1,8 @@
+{
+  "version": "7.3.17",
+  "url": "https://seu-servidor.com/Instalador-Liga-Dus-Cria-7.3.17.exe",
+  "sha256": "55C7FCB3B39E797E5A51E4910A2821CE12653D8ECA8C7635422DB1C471CC941B",
+  "notes": "Atualiza o cartão Brasil Clássico, mantém os seis Brasis históricos e preserva os Memory Cards independentes dos patches 2026 e Lendas.",
+  "mandatory": false,
+  "minimum_version": "7.0.0"
+}

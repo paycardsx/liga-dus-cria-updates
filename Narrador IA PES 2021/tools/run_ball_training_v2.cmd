@@ -1,0 +1,2 @@
+@echo off
+"C:\Users\ALIENWARE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" "C:\Users\ALIENWARE\Documents\Jogos\Liga Dus Cria\Narrador IA PES 2021\tools\train_ball_detector.py" --project "C:\Users\ALIENWARE\Documents\Jogos\Liga Dus Cria\Narrador IA PES 2021" --epochs 60 --name pes-ball-v2 >> "C:\Users\ALIENWARE\Documents\Jogos\Liga Dus Cria\Narrador IA PES 2021\artifacts\step-06\training-v2.out.log" 2>> "C:\Users\ALIENWARE\Documents\Jogos\Liga Dus Cria\Narrador IA PES 2021\artifacts\step-06\training-v2.err.log"

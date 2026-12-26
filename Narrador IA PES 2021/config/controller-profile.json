@@ -1,0 +1,70 @@
+﻿{
+    "version":  1,
+    "status":  "calibrated",
+    "api":  "XInput",
+    "slot":  0,
+    "deviceLabel":  "XInput 1",
+    "calibratedUtc":  "2026-08-12T16:51:28.1817376+00:00",
+    "digitalButtons":  [
+                           "A",
+                           "B",
+                           "X",
+                           "Y",
+                           "LB",
+                           "RB",
+                           "L3",
+                           "R3",
+                           "DPadUp",
+                           "DPadDown",
+                           "DPadLeft",
+                           "DPadRight",
+                           "Start",
+                           "Back"
+                       ],
+    "analogInputs":  {
+                         "leftTrigger":  {
+                                             "minimum":  0,
+                                             "maximum":  255,
+                                             "pressThreshold":  30
+                                         },
+                         "rightTrigger":  {
+                                              "minimum":  0,
+                                              "maximum":  255,
+                                              "pressThreshold":  30
+                                          },
+                         "leftStickX":  {
+                                            "minimum":  -32768,
+                                            "maximum":  32767,
+                                            "deadzone":  5000
+                                        },
+                         "leftStickY":  {
+                                            "minimum":  -32768,
+                                            "maximum":  32767,
+                                            "deadzone":  5000
+                                        },
+                         "rightStickX":  {
+                                             "minimum":  -32768,
+                                             "maximum":  32767,
+                                             "deadzone":  6000
+                                         },
+                         "rightStickY":  {
+                                             "minimum":  -32768,
+                                             "maximum":  32767,
+                                             "deadzone":  6000
+                                         }
+                     },
+    "playstationLabels":  {
+                              "A":  "X",
+                              "B":  "Circle",
+                              "X":  "Square",
+                              "Y":  "Triangle",
+                              "LB":  "L1",
+                              "RB":  "R1",
+                              "leftTrigger":  "L2",
+                              "rightTrigger":  "R2",
+                              "L3":  "L3",
+                              "R3":  "R3",
+                              "Start":  "Options",
+                              "Back":  "Touchpad/Share"
+                          }
+}

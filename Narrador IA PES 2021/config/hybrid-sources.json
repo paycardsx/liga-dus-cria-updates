@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "fusion": {
+    "maximumObservationAgeMilliseconds": 2000,
+    "confirmationThreshold": 0.72,
+    "neverNarrateBelow": 0.55
+  },
+  "sources": {
+    "sider": {
+      "enabled": true,
+      "provides": ["teams", "score", "period", "clock"]
+    },
+    "memory": {
+      "enabled": true,
+      "status": "ball-position-confirmed-current-session",
+      "readOnly": true,
+      "ballPosition": {
+        "layout": "float32-x-y-z",
+        "primaryAddress": "0x3DF895B4",
+        "mirrorAddress": "0x3DF8BF20",
+        "heightAxis": "y",
+        "groundHeightApproxMeters": 0.11,
+        "requiresRestartSignature": true
+      },
+      "pending": ["playerPositions", "controlledPlayerId", "possessionPlayerId", "lastTouchPlayerId"]
+    },
+    "vision": {
+      "enabled": true,
+      "ballModel": "models/pes-ball-v2/best.pt",
+      "provides": ["ballPosition", "cursorPosition", "trajectory"]
+    },
+    "hud": {
+      "enabled": true,
+      "provides": ["controlledPlayerName", "goalScorerCard", "substitutionCard"]
+    },
+    "controller": {
+      "enabled": true,
+      "status": "catalog-ready-monitor-pending",
+      "catalog": "config/pes2021-command-catalog.json",
+      "provides": ["rawButtons", "leftStick", "rightStick", "triggers", "actionIntent"]
+    },
+    "audio": {
+      "enabled": false,
+      "status": "optional-later"
+    }
+  }
+}
